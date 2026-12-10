@@ -187,7 +187,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           : 'Sign in to your registry workspace.',
                       style: const TextStyle(color: slate, fontSize: 16),
                     ),
-                    const SizedBox(height: 30),
+                    const SizedBox(height: 58),
                     TextFormField(
                       controller: _email,
                       keyboardType: TextInputType.emailAddress,
