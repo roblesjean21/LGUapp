@@ -1,0 +1,29 @@
+name: lgu_registry
+description: Android civil registry for LGU staff and administrators.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.11.0
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^8.3.7
+  shared_preferences: ^2.5.6
+  path_provider: ^2.1.6
+  supabase_flutter: ^2.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  shared_preferences_platform_interface: ^2.4.2
+  path_provider_platform_interface: ^2.1.3
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/forms/
+
+
+
+
+
